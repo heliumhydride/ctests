@@ -1,1 +1,4 @@
 a.out
+stackvm/asm
+stackvm/vm
+stackvm/out.bin

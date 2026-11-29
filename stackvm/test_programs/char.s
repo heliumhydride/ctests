@@ -1,0 +1,3 @@
+push 'x'
+putc
+halt
